@@ -1,27 +1,27 @@
 {
   "Mexico": {
-    "sentiment_score": 0.428,
+    "sentiment_score": 0.468,
     "momentum_score": 0.193,
-    "newsapi_score": 0.9,
+    "newsapi_score": 1.0,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812239Z"
+    "updated_at": "2026-12-16T20:30:18.488574Z"
   },
   "South Africa": {
-    "sentiment_score": 0.35,
+    "sentiment_score": -0.45,
     "momentum_score": -0.143,
-    "newsapi_score": 1.0,
+    "newsapi_score": -1.0,
     "gnews_score": 0.0,
-    "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812250Z"
+    "insight": "negative media coverage",
+    "updated_at": "2026-12-16T20:30:18.488584Z"
   },
   "South Korea": {
-    "sentiment_score": 0.281,
+    "sentiment_score": -0.119,
     "momentum_score": -0.339,
-    "newsapi_score": 1.0,
+    "newsapi_score": 0.0,
     "gnews_score": 0.0,
-    "insight": "poor recent form; positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812253Z"
+    "insight": "poor recent form",
+    "updated_at": "2026-12-16T20:30:18.488586Z"
   },
   "Czechia": {
     "sentiment_score": -0.177,
@@ -29,47 +29,47 @@
     "newsapi_score": 0.0,
     "gnews_score": 0.0,
     "insight": "poor recent form",
-    "updated_at": "2026-12-16T08:12:23.812255Z"
+    "updated_at": "2026-12-16T20:30:18.488588Z"
   },
   "USA": {
-    "sentiment_score": 0.45,
+    "sentiment_score": 0.6,
     "momentum_score": 0.0,
-    "newsapi_score": 0.75,
+    "newsapi_score": 1.0,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812257Z"
+    "updated_at": "2026-12-16T20:30:18.488590Z"
   },
   "Paraguay": {
-    "sentiment_score": 0.209,
+    "sentiment_score": 0.359,
     "momentum_score": -0.117,
-    "newsapi_score": 0.625,
+    "newsapi_score": 1.0,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812259Z"
+    "updated_at": "2026-12-16T20:30:18.488592Z"
   },
   "Australia": {
-    "sentiment_score": 0.268,
+    "sentiment_score": -0.232,
     "momentum_score": -0.378,
-    "newsapi_score": 1.0,
+    "newsapi_score": -0.25,
     "gnews_score": 0.0,
-    "insight": "poor recent form; positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812261Z"
+    "insight": "poor recent form",
+    "updated_at": "2026-12-16T20:30:18.488594Z"
   },
   "Turkey": {
-    "sentiment_score": 0.373,
+    "sentiment_score": -0.027,
     "momentum_score": -0.078,
-    "newsapi_score": 1.0,
+    "newsapi_score": 0.0,
     "gnews_score": 0.0,
-    "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812268Z"
+    "insight": "neutral signal across sources",
+    "updated_at": "2026-12-16T20:30:18.488599Z"
   },
   "Brazil": {
-    "sentiment_score": 0.422,
+    "sentiment_score": 0.326,
     "momentum_score": 0.17,
-    "newsapi_score": 0.906,
+    "newsapi_score": 0.667,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812271Z"
+    "updated_at": "2026-12-16T20:30:18.488602Z"
   },
   "Morocco": {
     "sentiment_score": 0.444,
@@ -77,47 +77,47 @@
     "newsapi_score": 1.0,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812273Z"
+    "updated_at": "2026-12-16T20:30:18.488604Z"
   },
   "Croatia": {
-    "sentiment_score": -0.405,
+    "sentiment_score": -0.005,
     "momentum_score": -0.014,
-    "newsapi_score": -1.0,
+    "newsapi_score": 0.0,
     "gnews_score": 0.0,
-    "insight": "negative media coverage",
-    "updated_at": "2026-12-16T08:12:23.812275Z"
+    "insight": "neutral signal across sources",
+    "updated_at": "2026-12-16T20:30:18.488606Z"
   },
   "Belgium": {
-    "sentiment_score": 0.453,
+    "sentiment_score": 0.053,
     "momentum_score": 0.151,
+    "newsapi_score": 0.0,
+    "gnews_score": 0.0,
+    "insight": "neutral signal across sources",
+    "updated_at": "2026-12-16T20:30:18.488608Z"
+  },
+  "France": {
+    "sentiment_score": 0.223,
+    "momentum_score": -0.124,
+    "newsapi_score": 0.667,
+    "gnews_score": 0.0,
+    "insight": "positive media coverage",
+    "updated_at": "2026-12-16T20:30:18.488610Z"
+  },
+  "Senegal": {
+    "sentiment_score": -0.055,
+    "momentum_score": -0.156,
+    "newsapi_score": 0.0,
+    "gnews_score": 0.0,
+    "insight": "neutral signal across sources",
+    "updated_at": "2026-12-16T20:30:18.488611Z"
+  },
+  "Argentina": {
+    "sentiment_score": 0.467,
+    "momentum_score": 0.19,
     "newsapi_score": 1.0,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812276Z"
-  },
-  "France": {
-    "sentiment_score": 0.334,
-    "momentum_score": -0.124,
-    "newsapi_score": 0.944,
-    "gnews_score": 0.0,
-    "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812278Z"
-  },
-  "Senegal": {
-    "sentiment_score": 0.145,
-    "momentum_score": -0.156,
-    "newsapi_score": 0.5,
-    "gnews_score": 0.0,
-    "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812280Z"
-  },
-  "Argentina": {
-    "sentiment_score": 0.363,
-    "momentum_score": 0.19,
-    "newsapi_score": 0.742,
-    "gnews_score": 0.0,
-    "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812281Z"
+    "updated_at": "2026-12-16T20:30:18.488615Z"
   },
   "Algeria": {
     "sentiment_score": -0.093,
@@ -125,31 +125,31 @@
     "newsapi_score": 0.0,
     "gnews_score": 0.0,
     "insight": "neutral signal across sources",
-    "updated_at": "2026-12-16T08:12:23.812283Z"
+    "updated_at": "2026-12-16T20:30:18.488616Z"
   },
   "Spain": {
-    "sentiment_score": 0.492,
+    "sentiment_score": 0.57,
     "momentum_score": 0.72,
-    "newsapi_score": 0.6,
+    "newsapi_score": 0.795,
     "gnews_score": 0.0,
     "insight": "strong recent form; positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812285Z"
+    "updated_at": "2026-12-16T20:30:18.488618Z"
   },
   "Saudi Arabia": {
-    "sentiment_score": -0.102,
+    "sentiment_score": 0.298,
     "momentum_score": -0.291,
-    "newsapi_score": 0.0,
+    "newsapi_score": 1.0,
     "gnews_score": 0.0,
-    "insight": "neutral signal across sources",
-    "updated_at": "2026-12-16T08:12:23.812287Z"
+    "insight": "positive media coverage",
+    "updated_at": "2026-12-16T20:30:18.488620Z"
   },
   "England": {
-    "sentiment_score": 0.346,
+    "sentiment_score": 0.146,
     "momentum_score": 0.347,
-    "newsapi_score": 0.562,
+    "newsapi_score": 0.062,
     "gnews_score": 0.0,
-    "insight": "strong recent form; positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812288Z"
+    "insight": "strong recent form",
+    "updated_at": "2026-12-16T20:30:18.488621Z"
   },
   "Ghana": {
     "sentiment_score": -0.14,
@@ -157,7 +157,7 @@
     "newsapi_score": 0.0,
     "gnews_score": 0.0,
     "insight": "poor recent form",
-    "updated_at": "2026-12-16T08:12:23.812290Z"
+    "updated_at": "2026-12-16T20:30:18.488623Z"
   },
   "Portugal": {
     "sentiment_score": 0.416,
@@ -165,31 +165,31 @@
     "newsapi_score": 1.0,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812292Z"
+    "updated_at": "2026-12-16T20:30:18.488625Z"
   },
   "Colombia": {
-    "sentiment_score": 0.375,
+    "sentiment_score": 0.0,
     "momentum_score": -0.0,
-    "newsapi_score": 0.625,
-    "gnews_score": 0.0,
-    "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812293Z"
-  },
-  "Germany": {
-    "sentiment_score": 0.065,
-    "momentum_score": -0.154,
-    "newsapi_score": 0.296,
+    "newsapi_score": 0.0,
     "gnews_score": 0.0,
     "insight": "neutral signal across sources",
-    "updated_at": "2026-12-16T08:12:23.812297Z"
+    "updated_at": "2026-12-16T20:30:18.488627Z"
   },
-  "Japan": {
-    "sentiment_score": 0.383,
-    "momentum_score": -0.048,
-    "newsapi_score": 1.0,
+  "Germany": {
+    "sentiment_score": 0.313,
+    "momentum_score": -0.154,
+    "newsapi_score": 0.917,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812299Z"
+    "updated_at": "2026-12-16T20:30:18.488629Z"
+  },
+  "Japan": {
+    "sentiment_score": 0.183,
+    "momentum_score": -0.048,
+    "newsapi_score": 0.5,
+    "gnews_score": 0.0,
+    "insight": "positive media coverage",
+    "updated_at": "2026-12-16T20:30:18.488631Z"
   },
   "Netherlands": {
     "sentiment_score": 0.451,
@@ -197,7 +197,7 @@
     "newsapi_score": 1.0,
     "gnews_score": 0.0,
     "insight": "positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812300Z"
+    "updated_at": "2026-12-16T20:30:18.488632Z"
   },
   "Ivory Coast": {
     "sentiment_score": -0.049,
@@ -205,22 +205,22 @@
     "newsapi_score": 0.0,
     "gnews_score": 0.0,
     "insight": "neutral signal across sources",
-    "updated_at": "2026-12-16T08:12:23.812302Z"
+    "updated_at": "2026-12-16T20:30:18.488634Z"
   },
   "Switzerland": {
-    "sentiment_score": -0.128,
+    "sentiment_score": 0.439,
     "momentum_score": 0.112,
-    "newsapi_score": -0.417,
+    "newsapi_score": 1.0,
     "gnews_score": 0.0,
-    "insight": "negative media coverage",
-    "updated_at": "2026-12-16T08:12:23.812304Z"
+    "insight": "positive media coverage",
+    "updated_at": "2026-12-16T20:30:18.488635Z"
   },
   "Qatar": {
-    "sentiment_score": -0.016,
+    "sentiment_score": 0.011,
     "momentum_score": -0.711,
-    "newsapi_score": 0.583,
+    "newsapi_score": 0.65,
     "gnews_score": 0.0,
     "insight": "poor recent form; positive media coverage",
-    "updated_at": "2026-12-16T08:12:23.812306Z"
+    "updated_at": "2026-12-16T20:30:18.488637Z"
   }
 }
